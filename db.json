@@ -1,0 +1,98 @@
+{
+  "trucks": [
+    {
+      "id": "TRK-01",
+      "driver": "Alex Kiprano",
+      "status": "In Transit",
+      "vehicle": "Scania R500"
+    },
+    {
+      "id": "TRK-02",
+      "driver": "Mercy Mwangi",
+      "status": "Idle",
+      "vehicle": "Volvo FH16"
+    },
+    {
+      "id": "TRK-03",
+      "driver": "David Ochieng",
+      "status": "Delayed",
+      "vehicle": "Mercedes Actros"
+    },
+    {
+      "id": "TRK-04",
+      "driver": "James Mutua",
+      "status": "In Transit",
+      "vehicle": "MAN TGX"
+    },
+    {
+      "id": "TRK-05",
+      "driver": "Grace Akinyi",
+      "status": "Idle",
+      "vehicle": "DAF XF"
+    },
+    {
+      "id": "TRK-06",
+      "driver": "Brian Otieno",
+      "status": "Under Maintenance",
+      "vehicle": "Iveco Stralis"
+    },
+    {
+      "id": "TRK-07",
+      "driver": "Faith Njeri",
+      "status": "In Transit",
+      "vehicle": "Scania G460"
+    },
+    {
+      "id": "TRK-08",
+      "driver": "Samuel Kamau",
+      "status": "Delayed",
+      "vehicle": "Volvo FM"
+    },
+    {
+      "id": "TRK-09",
+      "driver": "Patricia Wambui",
+      "status": "Idle",
+      "vehicle": "Mercedes Actros 2545"
+    },
+    {
+      "id": "TRK-10",
+      "driver": "Kevin Omondi",
+      "status": "In Transit",
+      "vehicle": "MAN TGS"
+    },
+    {
+      "id": "TRK-11",
+      "driver": "Lilian Chebet",
+      "status": "Under Maintenance",
+      "vehicle": "Renault T High"
+    },
+    {
+      "id": "TRK-12",
+      "driver": "Peter Kariuki",
+      "status": "In Transit",
+      "vehicle": "DAF XG+"
+    },
+    {
+      "id": "TRK-13",
+      "driver": "Agnes Moraa",
+      "status": "Idle",
+      "vehicle": "Scania P360"
+    }
+  ],
+  "shipments": [
+    {
+      "id": "SHP-101",
+      "truckId": "TRK-01",
+      "destination": "Mombasa",
+      "cargo": "Electronics",
+      "weightKg": 12000
+    },
+    {
+      "id": "SHP-102",
+      "truckId": "TRK-03",
+      "destination": "Kisumu",
+      "cargo": "Medical Supplies",
+      "weightKg": 4500
+    }
+  ]
+}
