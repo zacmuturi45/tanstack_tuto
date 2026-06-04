@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { useTrucks } from "../services/queries";
+import { useTrucks, useUpdateTruckStatus } from "../services/queries";
 import type { TruckStatus } from "../services/api";
 
 export default function TruckPage() {
   const [status, setStatus] = useState<TruckStatus>("Delayed");
+  const { mutate } = useUpdateTruckStatus(status);
 
   const { data, isError, isPending } = useTrucks(status);
   const colors = { "In Transit": "green", Idle: "red", Delayed: "orange" };
@@ -26,7 +27,15 @@ export default function TruckPage() {
           key={truck.id}
           style={{ display: "flex", alignItems: "center", gap: "10px" }}
         >
-          <strong>Driver name:</strong> {truck.driver}
+          <strong>Driver name:</strong>{" "}
+          {truck.status === "Delayed" && (
+            <button
+              onClick={() => mutate({ id: truck.id, newStatus: "In Transit" })}
+            >
+              Dispatch Truck
+            </button>
+          )}{" "}
+          {truck.driver}
           <strong>Truck Status:</strong>{" "}
           <span
             style={{

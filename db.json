@@ -15,7 +15,7 @@
     {
       "id": "TRK-03",
       "driver": "David Ochieng",
-      "status": "Delayed",
+      "status": "In Transit",
       "vehicle": "Mercedes Actros"
     },
     {
@@ -45,7 +45,7 @@
     {
       "id": "TRK-08",
       "driver": "Samuel Kamau",
-      "status": "Delayed",
+      "status": "In Transit",
       "vehicle": "Volvo FM"
     },
     {
@@ -94,5 +94,6 @@
       "cargo": "Medical Supplies",
       "weightKg": 4500
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
